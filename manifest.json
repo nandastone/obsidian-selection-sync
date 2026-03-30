@@ -1,0 +1,9 @@
+{
+  "id": "selection-sync",
+  "name": "Selection Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Syncs the current editor selection, heading, and cursor position to a JSON file for external tools.",
+  "author": "Matt Stone",
+  "isDesktopOnly": false
+}
